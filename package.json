@@ -1,0 +1,14 @@
+{
+  "name": "studio-lens",
+  "version": "1.0.0",
+  "description": "A visual design system browser with an embeddable, read-only inspector.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test model.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
