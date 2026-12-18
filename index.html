@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fb">
+  <meta name="description" content="Explore Orbit's design library, see controls in context and inspect their styles in Studio Lens.">
+  <title>Studio Lens — Orbit design system</title>
+  <style>
+    body { margin:0; min-height:100dvh; background:#f5f6fb; font:16px/1.5 system-ui,sans-serif; color:#202238 }
+    main { min-height:100dvh; display:grid; place-items:center; text-align:center }
+    article { padding:24px; max-width:480px }
+    h1 { font-size:44px; letter-spacing:-2px; margin:16px 0 4px }
+    p { margin:8px auto 26px; max-width:375px; color:#545e78 }
+    button { border:0; padding:14px 22px; border-radius:11px; background:#5741cb; color:white; font:600 15px system-ui; cursor:pointer }
+  </style>
+</head>
+<body>
+  <main><article>
+    <svg width="76" height="76" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#5b47d6"/><path d="M8 15L20 9L32 15L20 21ZM8 21L20 27L32 21M8 27L20 33L32 27" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/></svg>
+    <h1>Studio Lens</h1>
+    <p>Explore a sample product from individual controls to complete screens and user journeys.</p>
+    <button id="launch">Open design studio</button>
+    <noscript>Turn on JavaScript to explore the studio.</noscript>
+  </article></main>
+  <div id="studio"></div>
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>
